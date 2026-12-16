@@ -1,0 +1,2 @@
+{"_id":{"$oid":"64b000000000000000000001"},"surname":"Гончар","first_name":"Оксана","gender":"Ж","mobile_phone":"(067) 987-6543","activity_id":{"$numberInt":"2"},"country_id":1,"city_id":2,"email":"oksana@example.com","age_group_id":4}
+{"_id":{"$oid":"64b000000000000000000002"},"surname":"Кравець","first_name":"Данило","gender":"Ч","mobile_phone":"(050) 987-6543","activity_id":4,"country_id":2,"city_id":6,"email":"danylo@example.com","age_group_id":3}
